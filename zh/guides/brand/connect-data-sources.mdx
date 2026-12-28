@@ -1,0 +1,36 @@
+---
+title: "连接与管理数据源"
+description: "为当前品牌绑定或解绑 Google Search Console，并区分预留的自定义 API。"
+---
+
+> **状态说明**：数据源能力以当前产品实际提供的入口为准；本页依据原型 v1.0 资料整理，Custom API 属于预留功能，不应视为已可用。
+
+Data Sources 按品牌管理外部数据连接，目前可操作范围以 Google Search Console 为主。
+
+## 开始前
+
+- 已选择目标品牌。
+- Brand Kit 中已保存该品牌可用的网站地址；没有保存地址时无法绑定。
+- 拥有对应 Google Search Console 资源的授权账号。
+
+## 操作步骤
+
+1. 进入 Evidence → Data Sources，确认页面展示的是当前品牌。
+2. 在 Google Search Console 分区选择 Brand Kit 中已保存的网站地址并发起绑定。
+3. 按 Google 页面完成账号选择与授权；完成后回到 Avidant 查看连接状态。
+4. 需要解除绑定时，点击解绑并在确认弹窗中确认；取消不会改变现有连接。
+5. 如页面显示 Custom API 或类似入口，了解它属于后续阶段的预留能力，当前不要把它当作已配置的数据源。
+
+## 如何确认结果
+
+- 页面显示该品牌与对应网站的连接状态。
+- 解绑后状态恢复为未连接，且不影响 Brand Kit 中的网站资料。
+
+## 卡住时与边界
+
+- 没有可用网址、未完成授权或授权失效时，连接不会成功；重新检查前置条件。
+- Data Sources 的外部数据与 AI Search Analysis 的批次快照是不同来源，不要混为同一个时间范围或口径。
+
+## 相关文档
+
+[AI 搜索分析：问题、快照与指标](/zh/concepts/ai-search-analysis) · [功能状态、版本与支持范围](/zh/reference/feature-status) · [故障排查](/zh/troubleshooting)
