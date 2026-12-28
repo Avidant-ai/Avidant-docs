@@ -1,38 +1,31 @@
 ---
-title: "查看与处理 Findings"
-description: "在 Campaigns 工作区查看、筛选、移动、丢弃或恢复报告产生的发现。"
+title: "查看与处理发现（Findings）"
+description: "在“策略 → 发现”中筛选、移动、丢弃或恢复报告生成的机会和风险。"
 ---
 
-报告定稿后产生的 Findings 是机会或风险判断，不是必须全部执行的任务。你要做的是判断哪些值得进入策略、归到哪个 Campaign，哪些可以丢弃或暂不处理。
+报告定稿后生成的发现（Findings）展示在 **策略 → 发现** 中，用于归入策略或丢弃。
+
+![Avidant 策略、发现与任务界面](/images/actions.png)
 
 ## 开始前
 
-- 当前品牌有已定稿并完成诊断的报告；若报告尚未定稿或 Findings 尚未生成，见[故障排查](/zh/troubleshooting)。
-- 了解[Report、Finding、Campaign 与 Todo](/zh/concepts/report-finding-campaign-todo)的关系。
+- 当前品牌有已定稿并完成诊断的报告。若列表为空，查看[故障排查](/zh/troubleshooting)。
 
 ## 操作步骤
 
-1. 进入侧边栏 **Campaigns**，切换到 **Findings** 视图。
-2. 按 New / Applied、Opportunity / Risk、Campaign 筛选，或使用搜索框定位。
-3. 点击标题打开右侧详情，阅读发现内容；点击来源报告可返回对应 Report。
-4. 对 **New** 发现，可执行 **Move** 或 **Discard**：
-   - Move 打开弹窗选择目标 Campaign，确认后该发现归入目标 Campaign，并在该 Campaign 中显示为 New。
-   - Discard 把不采用的发现移入已丢弃收纳视图。
-5. 需要批量处理时，点击 Select 多选 New 发现，再批量移动或丢弃。
-6. 在已丢弃视图可逐条或批量 Restore；恢复后的发现重新可用于计划。
-7. **Applied** 表示该发现已用于当前 Todo 计划，不可移动或丢弃；需要调整时看计划刷新规则。
+1. 打开左侧 **策略**，切换到 **发现** 页签。
+2. 按 **状态**、**类型** 或 **策略** 筛选；点击 **已丢弃** 可查看已丢弃的条目。
+3. 点击条目标题查看详情及来源报告链接。
+4. 对状态为 **New** 的条目可执行：
+   - **移动**：选择目标策略，将发现归入该策略。
+   - **丢弃**：移入已丢弃视图，后续可恢复；不影响原报告。
+5. 批量处理时，点击 **多选** 勾选多条后统一操作。
+6. 已纳入任务计划的条目状态为 **Applied**，不可移动或丢弃。
 
-## 如何确认结果
+## 说明
 
-- New 视图减少、目标 Campaign 中能看到归入的发现，或已丢弃视图可找到刚丢弃的项。
-- Campaign 行的 Findings 数量反映总数与 New 数；点击数量可跳回对应筛选视图。
-
-## 边界
-
-- Finding 是报告诊断结果，不保证每条都值得投入；不要为了“清空列表”而机械移动。
-- 丢弃不等同于删除报告或原始证据；来源报告仍保留。
-- 将发现归入 Campaign 不会自动生成 Todo，仍需在 Campaign 中生成或刷新计划。
+- 将发现移入策略后，需在策略中生成或刷新计划，才会生成任务（Todos）。
 
 ## 相关文档
 
-[创建 Campaign 并归组发现](/zh/guides/planning/create-and-organize-campaigns) · [生成与刷新 Todos 计划](/zh/guides/planning/generate-and-refresh-todos) · [从报告到内容计划](/zh/tutorials/from-findings-to-content-plan)
+[Report、Finding、Campaign 与 Todo](/zh/concepts/report-finding-campaign-todo) · [创建策略并归组发现](/zh/guides/planning/create-and-organize-campaigns) · [生成与刷新任务计划](/zh/guides/planning/generate-and-refresh-todos)

@@ -1,35 +1,27 @@
 ---
-title: "创建 Campaign 并归组发现"
-description: "用 Campaign 组织相关 Findings，形成可以生成任务计划的策略单元。"
+title: "创建策略并归组发现"
+description: "在“策略”页签中新建策略，并将相关 Findings 归入同一策略。"
 ---
 
-Campaign 是策略与任务的组织单位：把围绕同一业务目标或主题的 Findings 放在一起，再据此生成一组 Todos。
+策略（Campaign）用于将围绕同一主题的发现（Findings）归组，并生成一组任务（Todos）。它不是广告投放活动。
 
 ## 开始前
 
-- 已了解 Findings 的基本状态与来源。
-- 想清楚这个 Campaign 要推进的业务目标，不要用单一内容标题代替策略边界。
+- 已了解 Findings 的状态和来源。
 
 ## 操作步骤
 
-1. 进入 **Campaigns**，停在默认的 Campaigns 视图。
-2. 点击 New Campaign，填写界面要求的名称与说明并保存。
-3. 打开 Campaign 详情或直接在同一行查看其 Findings 与 Todos 关系；列表用“总数 | New 数”表达发现，用“已完成 / 总数”表达任务进度。
-4. 将相关 New Findings 移动到这个 Campaign；不相关的留在原处或丢弃。
-5. 如果 Campaign 还没有 Findings，列表操作显示 Research：点击后进入 Home，以当前 Campaign 为分析目标发起报告或研究，而不是凭空生成任务。
-6. 需要调整时回到 Findings 视图移动发现；已应用于计划的发现受保护。
+1. 在左侧打开 **策略**，停留在 **策略** 页签。
+2. 点击右上角 **新建策略**，输入策略标题并点击 **创建策略**。
+3. 切换到 **发现** 页签，将相关的 `New` 发现移动到该策略。
+4. 列表中的 **发现 · 任务** 列显示当前策略关联的发现数量与任务进度。
+5. 若策略下尚无发现，可点击 **打开报告** 回到报告页面，待报告定稿生成发现后再归组。
 
-## 如何确认结果
+## 状态说明
 
-- Campaign 列表中能看到新 Campaign；详情中的 Findings 与 Todos 与预期一致。
-- 有 New 发现或未完成任务时，Campaign 显示为活跃；全部处理后可转为不活跃。
-
-## 边界
-
-- Campaign 不是广告投放活动、不是发布日历，也不会自动向外部平台做任何事。
-- 一个 Campaign 可以生成多条 Todos；它们不声称与某一条 Finding 一一对应。
-- 没有 Findings 时是不能生成 Todos 的，先做研究或归入已有发现。
+- 策略包含 `New` 发现或未完成任务时，状态为 **活动**；否则为 **非活动**。
+- 无发现时无法生成任务。
 
 ## 相关文档
 
-[Report、Finding、Campaign 与 Todo](/zh/concepts/report-finding-campaign-todo) · [查看与处理 Findings](/zh/guides/planning/review-findings) · [生成与刷新 Todos 计划](/zh/guides/planning/generate-and-refresh-todos)
+[Report、Finding、Campaign 与 Todo](/zh/concepts/report-finding-campaign-todo) · [查看与处理发现](/zh/guides/planning/review-findings) · [生成与刷新任务计划](/zh/guides/planning/generate-and-refresh-todos)

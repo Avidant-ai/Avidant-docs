@@ -1,57 +1,59 @@
 ---
 title: "界面与导航总览"
-description: "看懂 Home、Campaigns、Content、Evidence 与账户区域，以及核心对象之间的关系。"
+description: "说明左侧导航、各模块功能及模块间的关系。"
 ---
 
-Avidant 的界面按“工作发生在哪里”组织，而不是把所有按钮堆在一个页面。先看懂下面的对象关系，就能判断当前该去哪里。
+左侧导航按工作流顺序排列，顶部为首页与策略，中间为内容，下方为证据，底部为账户与通知。
 
-## 主导航
+![Avidant 首页与左侧导航](/images/home.png)
 
-| 区域 | 里面有什么 | 解决什么问题 |
+## 左侧导航
+
+| 菜单项 | 内容 | 用途 |
 | --- | --- | --- |
-| **Home** | 问题输入区、快捷任务、最近工作、对话与任务队列 | 从任务出发开始工作，找回最近生成的报告、文章或对话 |
-| **Campaigns** | Campaigns、Findings、Todos 三个视图 | 把报告产生的发现组织成策略与可执行任务 |
-| **Content** | Reports、Articles | 创建、审核、查看与发布报告和文章 |
-| **Evidence** | Brand Kit、AI Search Analysis、Data Sources | 维护品牌知识、查看 AI 搜索观察、连接数据源 |
-| **账户与通知** | 用量与订阅、语言、通知、反馈与帮助、退出 | 管理个人设置、额度与通知 |
+| **首页** | 智能输入框、推荐快捷问题、可用交付物、最近工作 | 发起新任务、选择模板、打开历史记录 |
+| **策略** | **策略**、**发现**、**任务** 三个页签 | 管理报告发现、组织策略并生成任务 |
+| **内容 → 报告** | 报告列表、报告模板库、Content Studio | 创建、修改、审核并定稿报告 |
+| **内容 → 文章** | 文章列表、文章模板库、发布记录 | 撰写、审核文章并记录平台发布链接 |
+| **证据 → 品牌知识库** | 品牌信息（含表达规则）、产品和服务、用户、竞争品牌、问答、配置 | 维护生成报告与文章所用的品牌资料 |
+| **证据 → AI 搜索分析** | AI 洞察、AI 来源、AI 情感倾向、提问矩阵、采集历史 | 查看 AI 回答中的品牌提及、来源和情感数据 |
+| **证据 → 数据源** | Google Search Console | 绑定或解绑外部搜索数据源 |
+| **账户与通知** | 用量与订阅、界面语言（English / 简体中文 / 繁體中文）、反馈与帮助、通知、退出登录 | 查看 Credits、切换语言、查看消息或联系支持 |
 
-## 对象关系一图看懂
+品牌初始化完成前，右下角会显示 **初始化待确认** 按钮。确认首份基础报告后，新建报告、新建文章和使用模板的入口才会解锁。
+
+## 模块关系
 
 ```text
-Brand Kit（已确认品牌知识）
-   └─ 为 AI Search Analysis、Report、Article 提供上下文
+品牌知识库（品牌资料与表达规则）
+   └─ 为 AI 搜索分析、报告、文章提供背景
 
-AI Search Analysis（批次快照） ──► 可被依赖监控数据的 Report 使用
+AI 搜索分析（采集批次快照） ──► 供依赖监测数据的报告引用
 
-Report ──► 审核定稿 ──► 正式版本 ──► Findings（机会 / 风险）
-                                         │
-                              用户审核、移动或丢弃
-                                         ▼
-                                     Campaign（策略单元）
-                                         │ 生成 / 刷新计划
-                                         ▼
-                                      Todos（任务）
-                                         │ Follow up
-                                         ▼
-                                      Article ──► 手动发布并登记链接
+报告 ──► 修改与证据审核 ──► 定稿 ──► 发现（Findings）
+                                        │ 移动或丢弃
+                                        ▼
+                                    策略（Campaign）
+                                        │ 生成 / 刷新计划
+                                        ▼
+                                    任务（Todo）
+                                        │ Follow up
+                                        ▼
+                                    文章 ──► 手动发布并登记链接
 ```
 
-**几个关键点**
+- **策略**用于汇集相关发现并生成任务，不是广告投放活动。
+- 一个策略可以包含多条发现，并生成一组任务；发现与任务不是一一对应关系。
+- 报告定稿后触发 Findings 诊断；文章在外部平台手动发布后，将链接登记到发布记录中。
 
-- Finding 属于 Campaign，但 Todo 不逐条绑定 Finding；一个 Campaign 可以汇集多个 Findings，并生成一组 Todos。
-- Campaign 是策略与工作组织单位，不是广告投放活动，也不是外部发布计划。
-- Report 定稿与 Article 首次发布是不同动作：前者的正式版本进入 Findings 诊断，后者需要你在外部平台发布并回填链接。
+## 常用入口
 
-## 按目的找入口
-
-| 我想…… | 去哪里 |
+| 目的 | 文档 |
 | --- | --- |
-| 描述一个任务让系统给出交付建议 | [Home：发起工作](/zh/guides/home/start-work-and-recent) |
-| 补充或修正品牌知识 | [Brand Kit](/zh/guides/brand/maintain-brand-kit) |
-| 查看 AI 在哪些问题上提到或引用品牌 | [AI Search Analysis](/zh/guides/analysis/read-ai-search-analysis) |
-| 创建并审核一份报告 | [创建报告](/zh/guides/reports/create-report-from-template) → [审核定稿](/zh/guides/reports/review-and-finalize-report) |
-| 把发现变成任务计划 | [处理 Findings](/zh/guides/planning/review-findings) → [生成 Todos](/zh/guides/planning/generate-and-refresh-todos) |
-| 写一篇文章并发布 | [修订文章](/zh/guides/content/revise-and-review-article) → [发布登记](/zh/guides/content/publish-and-register-article) |
-| 查一个术语或口径 | [术语表](/zh/glossary) / [指标与计算口径](/zh/reference/metrics-and-formulas) |
-
-> 本页只建立地图；每个入口的具体前置条件和操作反馈见对应指南。
+| 从首页发起任务 | [从 Home 发起工作](/zh/guides/home/start-work-and-recent) |
+| 维护品牌资料 | [维护品牌知识库](/zh/guides/brand/maintain-brand-kit) |
+| 查看 AI 搜索监测数据 | [查看 AI 搜索分析](/zh/guides/analysis/read-ai-search-analysis) |
+| 创建并定稿报告 | [创建报告](/zh/guides/reports/create-report-from-template) → [审核并定稿](/zh/guides/reports/review-and-finalize-report) |
+| 处理发现并生成任务 | [查看与处理发现](/zh/guides/planning/review-findings) → [生成与刷新任务计划](/zh/guides/planning/generate-and-refresh-todos) |
+| 审核并发布文章 | [修订文章](/zh/guides/content/revise-and-review-article) → [发布并登记链接](/zh/guides/content/publish-and-register-article) |
+| 查术语或计算方式 | [术语表](/zh/glossary) / [指标与计算口径](/zh/reference/metrics-and-formulas) |

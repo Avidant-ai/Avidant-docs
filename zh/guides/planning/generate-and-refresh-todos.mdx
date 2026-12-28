@@ -1,37 +1,29 @@
 ---
 title: "生成与刷新 Todos 计划"
-description: "在 Campaign 中生成或刷新任务计划，先审阅新增、保留与归档项，再确认应用。"
+description: "在策略中生成或刷新任务计划，预览新增、保留和归档项后确认。"
 ---
 
-Todos 计划把 Campaign 里已经应用的发现转化为可执行的内容任务。刷新不是简单重做：它会保留正在进行和已完成的工作，并归档被替换的未开始任务。
+Todos 计划将策略中的发现转为具体的内容任务。刷新计划时，进行中和已完成的任务会保留，被替换的未开始任务会进入已归档状态。
 
 ## 开始前
 
-- Campaign 中已有 Findings；如存在尚未处理的新发现，先按界面提示处理。
-- 了解 Finding 的 New 与 Applied 状态区别，以及 Todos 的四种状态。
+- 目标策略中已有可用的 `New` 发现。
 
 ## 操作步骤
 
-1. 进入 Campaigns，查看目标 Campaign 的可用操作：
-   - 有 New Findings、尚无已应用发现：**Generate Todos**。
-   - 已有 Applied Findings，同时又有新的 New：**Refresh Todos**。
-   - 没有 New Findings：不显示生成/刷新按钮，避免重复计划。
-2. 点击生成或刷新，系统先展示计划预览。
-3. 在预览中核对：本次将新增哪些 Todo；刷新时哪些未开始任务会被替换并归档；哪些进行中或已完成任务会被保留。
-4. 确认应用后生成新的 Todo 计划快照。取消预览不会改变现有待办。
-5. 需要查看被替换的未开始任务时，进入 Todos 视图，点击搜索框旁的 Archived 入口。
+1. 在左侧 **策略** 中查看目标策略的操作按钮：
+   - 只有 `New` 发现、尚无 `Applied` 发现：**Generate Todos**。
+   - 已有 `Applied` 发现且新增了 `New` 发现：**Refresh Todos**。
+   - 无 `New` 发现：不显示生成/刷新按钮。
+2. 点击按钮后，查看计划预览中的新增任务、将归档的未开始任务和保留任务。
+3. 确认应用后生成新计划；取消预览不影响现有任务。
+4. 在 **任务** 页签点击 **已归档** 可查看被替换的未开始任务。
 
-## 如何确认结果
+## 说明
 
-- Campaign 的 Todos 进度与详情更新，Todos 列表出现新增任务。
-- 被替换的未开始任务状态为 Archived，原进行中或已完成任务仍保留。
-
-## 边界
-
-- 生成计划不等于开始内容生产，也不等于发布；还需要执行 Todo。
-- 新 Findings 可能阻断待处理任务的继续操作；进行中任务通常仍可继续。
-- 计划数量与交付形式受当前模板、套餐和额度影响。
+- 生成任务不会自动开始内容生成或发布。
+- 任务数量与交付形式受当前套餐和 Credits 额度影响。
 
 ## 相关文档
 
-[执行 Todo 并跟进内容](/zh/guides/planning/execute-and-follow-up-todos) · [Report、Finding、Campaign 与 Todo](/zh/concepts/report-finding-campaign-todo) · [Account 与用量](/zh/guides/account/plans-usage-and-credits)
+[执行 Todo 并跟进内容](/zh/guides/planning/execute-and-follow-up-todos) · [Report、Finding、Campaign 与 Todo](/zh/concepts/report-finding-campaign-todo) · [查看套餐、额度与 Credits](/zh/guides/account/plans-usage-and-credits)

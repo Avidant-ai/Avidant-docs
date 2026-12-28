@@ -1,39 +1,38 @@
 ---
 title: "Report、Finding、Campaign 与 Todo"
-description: "理清报告、发现、策略单元与任务之间的关系和状态，避免把对象混为一谈。"
+description: "说明报告、发现、策略与任务四个对象之间的关系和状态。"
 ---
 
-从报告到内容之间有一条明确的对象链：Report 产生 Findings，Campaign 汇集 Findings 并生成 Todos。理解这套关系，可以避免在界面中反复问“我现在处理的到底是什么”。
+报告定稿后生成发现（Findings），策略（Campaign）汇集相关发现并生成任务（Todos）。
 
 ## 四个对象
 
-| 对象 | 它是什么 | 在哪里 | 下一步 |
+| 对象 | 说明 | 页面位置 | 后续动作 |
 | --- | --- | --- | --- |
-| **Report** | 对品牌、市场或机会进行诊断、研究与分析的交付物，有草稿与正式版本 | Content → Reports | 审核定稿；定稿后触发 Findings 诊断 |
-| **Finding** | 从已定稿报告中得出的机会或风险判断 | Campaigns → Findings | 审核、移动到 Campaign、丢弃或恢复 |
-| **Campaign** | 汇集相关 Findings 的策略组织单元，不是广告活动 | Campaigns 主视图 | 生成或刷新 Todos，推动内容工作 |
-| **Todo** | Campaign 下的一项内容任务，有交付形式、说明与状态 | Campaigns → Todos | 开始、继续或查看内容；Follow up 生成 Article |
+| **Report（报告）** | 诊断、研究或分析类文档，有草稿和已定稿状态 | 内容 → 报告 | 审核定稿，触发 Findings 诊断 |
+| **Finding（发现）** | 已定稿报告生成的机会或风险条目 | 策略 → 发现 | 移动到策略、丢弃或恢复 |
+| **Campaign（策略）** | 汇集相关 Findings 的组织单元 | 策略 → 策略 | 生成或刷新 Todo 计划 |
+| **Todo（任务）** | 策略下的具体内容工作条目 | 策略 → 任务 | 开始、继续或 Follow up 生成文章 |
 
-**Article** 是另一类内容交付物，可从 Todo Follow up 生成，也可由文章模板创建；它不属于 Report 的版本序列。
+**Article（文章）**是面向外部发布的文档，可从 Todo Follow up 生成，也可通过文章模板创建。
 
-## 状态怎么读
+## 状态说明
 
-- **Finding**：New 表示尚未纳入当前 Todo 计划；Applied 表示已纳入；Discarded 是已丢弃的收纳状态，可在对应视图恢复。Applied 的发现不可丢弃。
-- **Todo**：To process（待处理）→ In progress（进行中）→ Completed（已完成）；刷新计划时被替换的未开始任务进入 Archived（已归档，只读）。
-- **Campaign**：没有独立状态列；有 New Findings 或未完成 Todos 时视为活跃，否则不活跃。
+- **Finding**：`New` 表示尚未纳入任务计划；`Applied` 表示已纳入计划，不可移动或丢弃；已丢弃的条目可在已丢弃视图中恢复。
+- **Todo**：`To process`（待处理）→ `In progress`（进行中）→ `Completed`（已完成）；刷新计划时被替换的未开始任务会变为 `Archived`（已归档，只读）。
+- **Campaign**：存在 `New` 发现或未完成任务时为活动状态，否则为非活动状态。
 
-## 关系不要想当然
+## 关系规则
 
-- 一个 Campaign 可以有多个 Findings，也可以生成多个 Todos；但不是每条 Finding 都对应一条 Todo。
-- Todo 只归属 Campaign，不显示与某个 Finding 的逐条绑定。
-- 一个 Campaign 没有 Findings 时，可以从研究开始；不要为了凑任务而造发现。
-- 任务“已完成”表示对应内容工作已生成并可查看，不代表文章已经发布。
+- 一个策略可以包含多条发现，并生成一组任务。
+- 发现与任务不是一一对应关系，任务只归属策略。
+- 任务状态为 `Completed` 表示对应内容已生成，不代表文章已发布。
 
-## 典型路径
+## 基本流程
 
-1. 报告定稿 → 产生 Findings。
-2. 在 Findings 中判断机会/风险，把有价值的内容移到相应 Campaign，丢弃不采用的。
-3. 在 Campaign 中生成或刷新 Todo 计划，先审阅预览再确认。
-4. 开始 Todo，按需要 Follow up 为文章；文章发布是之后独立的一步。
+1. 报告定稿，生成 Findings。
+2. 在 **策略 → 发现** 中将条目移入对应策略，或丢弃暂不处理的条目。
+3. 在策略中生成或刷新 Todo 计划，审阅预览后确认。
+4. 开始执行 Todo，按需要 Follow up 生成文章。
 
-对应操作见[查看与处理 Findings](/zh/guides/planning/review-findings)、[创建 Campaign 并归组发现](/zh/guides/planning/create-and-organize-campaigns)、[生成与刷新 Todos 计划](/zh/guides/planning/generate-and-refresh-todos)。
+相关操作：[查看与处理发现](/zh/guides/planning/review-findings)、[创建策略并归组发现](/zh/guides/planning/create-and-organize-campaigns)、[生成与刷新任务计划](/zh/guides/planning/generate-and-refresh-todos)。
