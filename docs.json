@@ -34,7 +34,7 @@
       "x": "https://x.com/avidant_ai"
     }
   },
-  "description": "Avidant 用户手册：从品牌知识、AI 搜索分析到报告、发现、任务与可审核内容的交付指南。",
+  "description": "了解如何使用 Avidant 规划选题、撰写品牌内容、审核证据和管理发布记录。",
   "navigation": {
     "languages": [
       {
@@ -44,114 +44,65 @@
             "group": "快速开始",
             "icon": "bullseye-arrow",
             "pages": [
-              "zh/index",
               "zh/getting-started/overview",
-              "zh/getting-started/account-workspace",
-              "zh/getting-started/interface-overview"
+              "zh/getting-started/account-and-init",
+              "zh/getting-started/languages"
             ]
           },
           {
-            "group": "核心概念",
-            "icon": "atom-alt",
+            "group": "内容创作与发布",
+            "icon": "edit",
             "pages": [
-              "zh/concepts/how-avidant-works",
-              "zh/concepts/brand-knowledge",
-              "zh/concepts/evidence-and-citations",
-              "zh/concepts/ai-search-analysis",
-              "zh/concepts/report-finding-campaign-todo",
-              "zh/concepts/content-lifecycle"
-            ]
-          },
-          {
-            "group": "操作指南",
-            "icon": "compass",
-            "pages": [
-              {
-                "group": "开始工作",
-                "icon": "play",
-                "pages": [
-                  "zh/guides/home/start-work-and-recent"
-                ]
-              },
-              {
-                "group": "品牌与知识",
-                "icon": "building",
-                "pages": [
-                  "zh/guides/brand/setup-brand",
-                  "zh/guides/brand/maintain-brand-kit",
-                  "zh/guides/brand/import-and-review-materials",
-                  "zh/guides/brand/maintain-writing-rules",
-                  "zh/guides/brand/connect-data-sources"
-                ]
-              },
-              {
-                "group": "AI 搜索与报告",
-                "icon": "chart-line",
-                "pages": [
-                  "zh/guides/analysis/configure-question-matrix",
-                  "zh/guides/analysis/read-ai-search-analysis",
-                  "zh/guides/reports/create-report-from-template",
-                  "zh/guides/reports/review-and-finalize-report"
-                ]
-              },
-              {
-                "group": "发现、策略与任务",
-                "icon": "route",
-                "pages": [
-                  "zh/guides/planning/review-findings",
-                  "zh/guides/planning/create-and-organize-campaigns",
-                  "zh/guides/planning/generate-and-refresh-todos",
-                  "zh/guides/planning/execute-and-follow-up-todos"
-                ]
-              },
-              {
-                "group": "创作与发布",
-                "icon": "edit",
-                "pages": [
-                  "zh/guides/content/work-with-evidence",
-                  "zh/guides/content/revise-and-review-article",
-                  "zh/guides/content/publish-and-register-article",
-                  "zh/guides/content/manage-language-versions"
-                ]
-              },
-              {
-                "group": "账户与用量",
-                "icon": "wallet",
-                "pages": [
-                  "zh/guides/account/plans-usage-and-credits",
-                  "zh/guides/account/manage-subscription"
-                ]
-              }
+              "zh/content/start-a-task",
+              "zh/content/templates",
+              "zh/evidence/brand-kit-and-rules",
+              "zh/evidence/import-materials",
+              "zh/content/articles",
+              "zh/content/evidence-and-writeback",
+              "zh/content/multilingual-versions",
+              "zh/content/publishing"
             ]
           },
           {
             "group": "实战教程",
             "icon": "book-open-lines",
             "pages": [
-              "zh/tutorials/first-brand-first-report",
-              "zh/tutorials/from-findings-to-content-plan",
-              "zh/tutorials/from-todo-to-published-article"
+              "zh/tutorials/todo-to-published-article",
+              "zh/tutorials/first-brand-and-report",
+              "zh/tutorials/findings-to-plan"
             ]
           },
           {
-            "group": "参考",
-            "icon": "tools",
+            "group": "选题与 AI 搜索分析",
+            "icon": "shield-check",
             "pages": [
-              "zh/reference/metrics-and-formulas",
-              "zh/reference/templates",
-              "zh/reference/publishing-platforms",
-              "zh/reference/feature-status",
-              "zh/reference/plans-and-credits",
-              "zh/reference/data-privacy-security"
+              "zh/evidence/ai-search-data",
+              "zh/evidence/question-matrix",
+              "zh/evidence/insights-sources-sentiment",
+              "zh/evidence/batch-history",
+              "zh/evidence/data-sources"
+            ]
+          },
+          {
+            "group": "报告与内容规划",
+            "icon": "route",
+            "pages": [
+              "zh/content/reports",
+              "zh/strategy/concepts-and-flow",
+              "zh/strategy/findings",
+              "zh/strategy/actions",
+              "zh/strategy/todos"
             ]
           },
           {
             "group": "支持",
             "icon": "question-circle",
             "pages": [
-              "zh/faq",
-              "zh/troubleshooting",
-              "zh/glossary"
+              "zh/support/faq",
+              "zh/support/troubleshooting",
+              "zh/support/glossary",
+              "zh/support/plans-and-credits",
+              "zh/support/privacy-and-security"
             ]
           }
         ]
