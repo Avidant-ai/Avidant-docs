@@ -1,0 +1,320 @@
+---
+title: "Connect Google Search Console"
+og:description: "Connect a Search Console property to your brand and ask the AI Agent to analyze queries and pages, identify new topics, and prioritize updates."
+---
+
+Connect Google Search Console to see what potential customers search for, which pages bring them to your website, and which articles could benefit from an update.
+
+As you plan content in Avidant, ask the AI Agent to analyze search queries and compare them with the material on your site. You can use the results to decide when to improve an existing page and when to write a new article.
+
+## How can Google Search Console help you plan content?
+
+Google Search Console shows how your website performs in Google Search. Once you connect it to Avidant, you can use the following data in your research.
+
+| Data | What it tells you |
+| --- | --- |
+| Search queries | Which words and phrases people use to find your site |
+| Impressions | How often your content appears in Google Search results |
+| Clicks | How often people click through to your site from search results |
+| Click-through rate (CTR) | The percentage of impressions that lead to clicks |
+| Average position | Where your results appear in Google Search on average |
+| Landing pages | Which pages receive visits from Google Search |
+
+See Google’s [guide to the Search Console Performance report](https://support.google.com/webmasters/answer/7576553?hl=en) for details on how it calculates these metrics.
+
+### Find new topics
+
+Search queries reflect the questions people have as they research products, compare options, and decide what to buy.
+
+Look for patterns in the queries to understand the following.
+
+- How potential customers describe their needs.
+- Which features and use cases matter to them.
+- What they want to know before they buy.
+- Which searches already bring your brand into view.
+- Which questions your current content only partly answers.
+
+Use these patterns to choose topics for further research and decide what to cover in your next articles.
+
+### Improve existing articles
+
+Search performance can help you decide which published pages to review first.
+
+| What you see | What to check |
+| --- | --- |
+| Many impressions but a low CTR | Do the title and page description make the value of the article clear? |
+| Some impressions but a low average ranking | Does the article answer the reader’s question in enough detail? |
+| Several related queries lead to the same page | Does that page address the needs behind each query? |
+| A page consistently attracts search traffic | Are product details, figures, and instructions still accurate? |
+| Search queries only partly match the page topic | Would a revision meet the need, or does the topic deserve a separate article? |
+
+Use the data to prioritize your review. Check the page against your product information and the reader’s needs before deciding what to change.
+
+### Review performance after publication
+
+Once Google has indexed an article, you can check how the page performs in search. As you publish more content, look for changes over time.
+
+- Are impressions and clicks increasing across the site?
+- Which articles have started to attract search traffic?
+- Which product and business topics are gaining attention?
+- Which pages could benefit from further work?
+
+Use these findings when you review published content and adjust your writing plan.
+
+## Before you connect
+
+### Check your brand’s website
+
+Avidant compares the domains in your Brand Kit with the properties in Google Search Console to determine which sites you can connect to the current brand.
+
+1. Select the brand in the upper-left corner.
+2. Go to **Evidence → Brand Kit**.
+3. Select **Brand information**.
+4. Check the **Website** field.
+5. If the address is missing or incorrect, enter the correct URL and save it.
+
+![Brand information in the Brand Kit showing the brand name and website address](/images/en/evidence/data-sources/gsc-website.png)
+
+If a product has its own website, also check its URL under **Brand Kit → Products & services**.
+
+See [Brand information and writing rules](/en/evidence/brand-kit-and-rules) for details.
+
+### Check your Google Search Console permissions
+
+Choose a Google account that can access the site’s Search Console data. If your team already uses Search Console, you can authorize an account that has access to the property.
+
+If you need access, ask the property owner to add your Google account. See Google’s guide to [managing users and permissions](https://support.google.com/webmasters/answer/7687615?hl=en).
+
+If your brand hasn’t used Search Console before, complete these steps first.
+
+1. Sign in to [Google Search Console](https://search.google.com/search-console/).
+2. Add the website you want to manage.
+3. Follow Google’s instructions to verify ownership.
+4. Check that you can open the site’s search performance report.
+
+For details, see [Add a website property to Search Console](https://support.google.com/webmasters/answer/34592?hl=en).
+
+## Connect Google Search Console
+
+### Step 1. Authorize your Google account
+
+1. Switch to the brand you want to connect.
+2. Go to **Evidence → Data Sources** in the sidebar.
+3. Find **Google Search Console**.
+4. Select **Bind**.
+
+   ![Google Search Console marked Not connected, with the Bind button on the right](/images/en/evidence/data-sources/gsc-entry.png)
+
+5. On the Google authorization page, choose the account you want to use.
+6. Review the requested permissions and approve access.
+
+Avidant requests read-only access to Search Console data and permission to read the email address of the authorized account.
+
+After authorization, Google returns you to Avidant. A dialog opens with the properties available to the account.
+
+![Authorized Google account and a choice of domain and URL-prefix properties](/images/en/evidence/data-sources/gsc-sites.png)
+
+### Step 2. Choose a property
+
+A Google account may have access to several sites. Choose the property you want Avidant to use for this brand.
+
+Avidant compares the available properties with the websites saved in your Brand Kit.
+
+| Label | Meaning |
+| --- | --- |
+| Brand domain match | The domain matches the brand’s website. |
+| Product domain match | The domain matches a product website in the Brand Kit. |
+| Domain mismatch | The domain doesn’t match the brand or its products. |
+| Unverified | The account doesn’t have verified access to this property. |
+| Currently bound | The brand is already using this property. |
+
+![Available brand and product properties, with an unrelated domain disabled](/images/en/evidence/data-sources/gsc-match.png)
+
+Select the property and choose **Bind**.
+
+You can only bind a property if the domain matches the brand’s website or a product website and the authorized account has access.
+
+### Step 3. Confirm the connection
+
+Return to **Evidence → Data Sources**. The Google Search Console row should show **Connected**, the selected property, and the authorized Google account.
+
+![Connected Google Search Console property and account, with actions to change or unbind the site](/images/en/evidence/data-sources/gsc-connected.png)
+
+Check the property and email address to make sure you’re using the right data for this brand.
+
+## Which property should I choose?
+
+Google Search Console supports two property types. The property you bind determines which URLs your analysis covers.
+
+| Property type | Example | Coverage |
+| --- | --- | --- |
+| Domain | `example.com` | The domain and its subdomains across protocols |
+| URL prefix | `https://www.example.com/` | Only URLs that start with this exact prefix |
+| URL prefix | `https://www.example.com/blog/` | Pages under this blog directory |
+
+When several properties match the brand, choose the one that fits your research.
+
+- To review the entire website, choose the domain property.
+- To focus on a separate product site, choose that product’s property.
+- To study a section such as a blog or help center, choose the URL-prefix property for that directory.
+
+See Google’s [guide to property types](https://support.google.com/webmasters/answer/34592?hl=en) for more on coverage.
+
+## Use Google Search data to plan and write content
+
+Once connected, ask the AI Agent in Avidant to query and analyze Search Console data for the current brand.
+
+### Review overall site performance
+
+Ask the AI Agent to summarize how often people see your website in Google Search and click through to it.
+
+> Analyze our website’s Search Console data for the last 28 days. Include impressions, clicks, average CTR, and average position. How did clicks change compared with the previous 28 days?
+
+Avidant supports three reporting periods.
+
+- Last 7 days
+- Last 28 days
+- Last 90 days
+
+If you don’t specify a period, Avidant uses the last 28 days.
+
+### Explore search queries
+
+Ask the AI Agent to sort queries by impressions, clicks, CTR, or average position. You can also focus on a product name or a term relevant to your business.
+
+> Group queries with high impressions over the last 90 days by what the searcher wants to know. Which topics would work well as product introductions, comparisons, or FAQs?
+
+Narrow the request to research a particular product.
+
+> Filter for queries that include our product name. Which features, prices, and conditions do people ask about most?
+
+### Identify pages to update first
+
+Ask the AI Agent to look for queries and pages that already receive impressions but have a low CTR or room to improve their ranking.
+
+> Find queries with high impressions and a low CTR over the last 28 days. Show the associated pages, impressions, clicks, CTR, and average position. Which pages should we review first?
+
+![The AI Agent uses sample data to compare queries and landing pages and recommends reviewing the trial page first](/images/en/evidence/data-sources/gsc-analysis.png)
+
+Next, ask the AI Agent to read the pages and check whether their titles, structure, product details, and answers address what people searched for.
+
+### Turn your research into a writing plan
+
+Ask the AI Agent to compare the search analysis with your Brand Kit, product materials, and existing content.
+
+> Use these search queries, our Brand Kit, and the published pages on our website to plan the next round of content. Separate articles to update from new articles to write. For each one, identify the audience, the question it should answer, and the best format.
+
+For a larger research project, include the search analysis in a report. Use the findings to plan campaigns and create writing tasks.
+
+- [Create and finalize a report](/en/content/reports)
+- [Review report findings](/en/strategy/findings)
+- [Create and manage campaigns](/en/strategy/actions)
+- [Plan and complete writing tasks](/en/strategy/todos)
+
+## How does Google Search data differ from AI search data?
+
+You can use both sources in Avidant to understand how people find information about your brand.
+
+| What you’re comparing | Google Search Console | AI Search Analysis |
+| --- | --- | --- |
+| Data source | Your site’s actual performance in Google Search | AI answers Avidant collects using the question matrix |
+| What you study | Queries, web pages, and visits from search | AI answers, brand mentions, and cited sources |
+| Key metrics | Impressions, clicks, CTR, and average position | Brand visibility, ranking, sentiment, and citations |
+| What you can learn | Which search terms lead people to your website | How AI platforms describe, evaluate, and recommend your brand |
+| How it guides writing | Identify demand and assess existing pages | Find missing information, inaccurate descriptions, and gaps in coverage |
+
+Use both sources when planning content. For example, a product topic may receive many impressions in Google Search while AI answers rarely mention your brand. Review the sources those answers cite, then check whether your own pages clearly explain the product’s capabilities, use cases, and advantages.
+
+See [Data coverage and updates](/en/evidence/ai-search-data) for details on AI search data.
+
+## Manage your connection
+
+### Change the property
+
+To adjust the scope of your analysis, choose a different property.
+
+1. Go to **Evidence → Data Sources**.
+2. Find Google Search Console.
+3. Select **Change site**.
+4. Choose the property you want to use.
+5. Select **Save change**.
+
+![The blog directory selected in place of the currently bound domain, with Save change enabled](/images/en/evidence/data-sources/gsc-change.png)
+
+Future queries will use the new property.
+
+### Switch Google accounts
+
+If the authorized account can’t access the site you need, select **Switch Google account** in the property selection dialog. Authorize another account, then select and bind the property.
+
+### Unbind a site
+
+1. Go to **Evidence → Data Sources**.
+2. Find Google Search Console.
+3. Select **Unbind**.
+4. Decide whether to select **Also revoke Google account authorization**.
+5. Select **Unbind** to keep access or **Revoke** if you selected the checkbox.
+
+![Unbind dialog with Also revoke Google account authorization selected and the Revoke button visible](/images/en/evidence/data-sources/gsc-unbind.png)
+
+| Action | What happens |
+| --- | --- |
+| Unbind only | The property is disconnected. You can select another property using the existing authorization. |
+| Unbind and revoke access | The property is disconnected and authorization is revoked. You’ll need to authorize Google access again. |
+
+Unbinding leaves the website address in your Brand Kit.
+
+## Connection status
+
+| Status | Meaning | What to do |
+| --- | --- | --- |
+| Not connected | The brand has no Search Console connection. | Select **Bind**. |
+| Authorized · Select a property | The account is authorized, but no property is bound. | Select **Select site**. |
+| Connected | Both authorization and property binding are complete. | Ask the AI Agent to analyze search data. |
+| Authorization expired | The previous authorization expired or was revoked. | Select **Re-authorize**. |
+| Connection error | There was a problem with the connection or a query. | Check property access, change the site, or authorize your account again. |
+
+## Frequently asked questions
+
+### Do I have to connect Search Console to use Avidant?
+
+No. You can manage your Brand Kit, research topics, write articles and reports, and analyze AI search without a connection. Connecting Search Console adds your site’s Google Search data to this work.
+
+### Why does the status still say “Authorized · Select a property”?
+
+Authorizing an account is the first step. Select **Select site**, choose the property for the current brand, and select **Bind**.
+
+### Why can’t I find my site?
+
+Check the following.
+
+- Did you authorize the right Google account?
+- Has the property been added to Search Console?
+- Has the owner verified the property?
+- Can this Google account access it?
+
+After resolving any issues, select **Refresh list** in the property selection dialog.
+
+### Why do I see “Domain mismatch”?
+
+Avidant compares the site with the brand and product websites in the Brand Kit. Check the brand’s website address. For a separate product site, also check the URL saved for that product.
+
+### Can a brand connect to multiple properties at once?
+
+Each brand can use one property at a time. Select **Change site** to switch to another eligible property. You can connect different properties to different brands.
+
+### Why is data from the last few days missing?
+
+Search Console takes time to process data. Avidant ends its reporting period three days before the query date, using UTC. For example, a request on June 30 for the last 28 days covers a period ending June 27.
+
+### Why are some queries missing from the results?
+
+Search Console limits the rows it returns. Your filters, sort order, and result count also affect which terms Avidant displays. Use the list to study the main searches that bring up your site.
+
+For details, see Google’s [Search Analytics query documentation](https://developers.google.com/webmaster-tools/v1/searchanalytics/query?hl=en).
+
+### Can Avidant change my Search Console data?
+
+Avidant uses read-only permission to query search performance. This connection can’t change your properties, site settings, or Search Console data.
+
+See Google’s [Search Console API authorization guide](https://developers.google.com/webmaster-tools/v1/how-tos/authorizing?hl=en) for details.

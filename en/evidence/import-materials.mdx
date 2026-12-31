@@ -1,0 +1,296 @@
+---
+title: "Import materials and resolve conflicts"
+og:description: "Import product manuals, brand guidelines, and FAQs into the Brand Kit. Check the extracted information and decide which entries to add, replace, or skip."
+---
+
+If your team already has company profiles, product manuals, sales materials, policy documents, or FAQs, you can import those files into Avidant to build and update your Brand Kit.
+
+Avidant extracts information you can reuse in future articles. It checks your existing brand information, products, audiences, and competitors to suggest where each item belongs and how to save it.
+
+Review each proposed entry, correct any inaccuracies, and decide what to add, replace, or skip.
+
+**Avidant updates the Brand Kit only after you review the items and confirm your changes.**
+
+## What should you import?
+
+Start with materials your team has verified and expects to use across multiple articles.
+
+| Source material | Information Avidant can extract |
+| --- | --- |
+| Company profiles | Brand positioning, history, strengths, and value proposition |
+| Product manuals | Features, specifications, requirements, and limitations |
+| Pricing and plan details | Plan differences, billing options, trial policies, and purchase terms |
+| Brand guidelines | Brand names, terminology, writing rules, and phrases to avoid |
+| Audience research | Target readers, needs, reasons for buying, and decision criteria |
+| Competitive analysis | Competing brands, product features, differences, and market positioning |
+| Customer support materials | Common questions, approved answers, and service policies |
+| Credentials and case studies | Certifications, industry awards, customer stories, and supporting figures |
+
+If you only need a document for one article, such as a brief for a short campaign, attach it when you [create the article](/en/content/start-a-task).
+
+For guidance on where to store different kinds of information, see [Brand information and writing rules](/en/evidence/brand-kit-and-rules).
+
+## Import workflow
+
+The import dialog walks you through three steps.
+
+| Step | What to do |
+| --- | --- |
+| Upload source material | Choose a file for Avidant to read and extract information from. |
+| Review extracted knowledge | Check each item, the brand or product it belongs to, the section, and the proposed action. |
+| Confirm changes | Review the selected items and their destinations, then save them to the Brand Kit. |
+
+## Upload source material
+
+Go to **Evidence → Brand Kit**. Check the current brand and select **Improve Brand Kit** in the upper-right corner.
+
+![Improve Brand Kit in the upper-right corner of the Brand Kit page](/images/en/evidence/import-materials/import-entry.png)
+
+Select **Browse files** and choose the file to import.
+
+![Upload source material dialog with the Browse files button, supported formats, and size limit](/images/en/evidence/import-materials/import-upload.png)
+
+### Supported file formats
+
+| Format | Extensions | Typical uses |
+| --- | --- | --- |
+| Plain text | .txt | Company profiles, product descriptions, and business policies |
+| Markdown | .md, .markdown | Product documentation, help center articles, and writing guidelines |
+| HTML | .html, .htm | Company websites, product pages, and other web content |
+| CSV | .csv | Product catalogs, feature comparison tables, and FAQs |
+| JSON | .json | Structured brand information exported from another system |
+
+The maximum file size is **1 MB**.
+
+For Word, PDF, or Excel files, convert the relevant content to a supported format first. Split larger files by product, business area, or chapter and upload the parts separately.
+
+### Improve extraction accuracy
+
+The structure of your file affects how well Avidant can interpret the information. Before uploading, check the following details.
+
+- Keep the document title and section headings clear.
+- Name each product, plan, and version explicitly.
+- Include effective dates and conditions for prices, figures, and business policies.
+- Preserve column headings, units, and explanatory notes in tables.
+- Remove outdated, unverified, or irrelevant information.
+
+For example, when preparing plan details, keep each plan name together with its benefits and restrictions.
+
+| Plan | Free trial | File exports |
+| --- | --- | --- |
+| Basic | 7 days | Available with a watermark |
+| Pro | 14 days | Available with a watermark |
+
+This helps Avidant distinguish the plans and assign the correct benefits to each one.
+
+### Wait for extraction
+
+Avidant uploads and processes the file as soon as you select it.
+
+The dialog shows progress while Avidant extracts information. When extraction finishes, **Review extracted knowledge** opens.
+
+![Avidant processing the Pro trial guide with a progress bar and elapsed time](/images/en/evidence/import-materials/import-progress.png)
+
+Extracting information from a file uses Credits.
+
+## Review extracted knowledge
+
+Avidant organizes the information into individual items and suggests a destination and an action for each one.
+
+A single product manual can cover the product overview, core features, restrictions, service policies, and FAQs. Review these items separately and save each one in the appropriate section of the Brand Kit.
+
+### Check the content
+
+Review **Extracted content (review before saving)** for each item.
+
+- Does the text accurately reflect the source?
+- Are any prerequisites or limitations missing?
+- Are the product name, version, price, dates, and figures correct?
+- Could someone misinterpret the text without the original context?
+- Will the information be useful in future articles?
+
+Edit the text directly if anything is incomplete or inaccurate.
+
+For example, a product manual might describe the trial this way.
+
+> The Pro plan includes a 14-day free trial. You can export design files during the trial. All trial exports include a watermark.
+
+If the extracted text says only “Pro lets you export design files for free,” add the trial duration and watermark restriction before saving.
+
+### Check where each item will go
+
+Use the category, owner, and section to place each item in the right part of the Brand Kit.
+
+![Saving trial export restrictions as a new item under Additional information for Forma Studio Pro](/images/en/evidence/import-materials/import-review.png)
+
+| Field | Meaning |
+| --- | --- |
+| Category | The relevant tab, such as Brand information, Products & services, Audiences, Competitors, or Q&A |
+| Specific owner | The brand, product, audience, competitor, or competing product the information describes |
+| Save section | Where to store the item within that profile |
+| Action | Whether to add an item or replace existing content |
+
+Here are four examples of how to assign items.
+
+| Extracted information | Category | Specific owner | Save section |
+| --- | --- | --- | --- |
+| Always write the brand name as Forma Studio. | Brand information | Forma Studio | Expression rules |
+| Pro includes a 14-day free trial. | Products & services | Forma Studio Pro | Standard statements |
+| Files exported during the trial include a watermark. | Products & services | Forma Studio Pro | Additional information |
+| Team leads prioritize collaboration and version control. | Audiences | Design team leads | Decision criteria |
+
+In the import dialog, **Expression rules** corresponds to **Writing rules** in the profile, and **Additional information** corresponds to **Supporting facts**.
+
+If Avidant suggests the wrong destination, choose another one from the menus. Check the section and action again after changing the category or owner.
+
+### Review questions and answers
+
+For **Q&A** items, review and edit the two fields separately.
+
+- **Question** is what a customer might ask.
+- **Approved answer** is the response your team has verified.
+
+![A Q&A item with separate fields for the question about trial exports and the approved answer](/images/en/evidence/import-materials/import-qa.png)
+
+Make sure the answer is complete and accurate. Include any relevant product versions, regions, or conditions.
+
+### Skip an item
+
+Clear **Save this item** if the information already exists, needs verification, or has little long-term value for the Brand Kit.
+
+Avidant skips unchecked items during this import.
+
+## Add or replace information
+
+Choose how to update the Brand Kit based on what the new material changes.
+
+### Add a new item
+
+Select **Add new item** for new product details, brand positions, writing guidelines, or other information missing from the Brand Kit.
+
+Adding an item keeps the existing entries.
+
+For example, the Brand Kit might already include the length of the Pro trial. If a new manual explains the export restrictions, add those as a separate item under **Additional information**.
+
+### Replace an existing item
+
+Select **Replace existing item** when a policy, feature, or other detail has changed.
+
+For standard statements, writing rules, and supporting facts, use **Choose an existing item to replace** to identify the exact entry to update.
+
+![The new 14-day trial statement and the selected entry that still says 7 days](/images/en/evidence/import-materials/import-replace.png)
+
+| Before | After |
+| --- | --- |
+| The Pro plan includes a 7-day free trial. | The Pro plan includes a 14-day free trial. |
+
+Once you have confirmed that the new trial policy is in effect, replace the earlier statement.
+
+### Fields that hold a single value
+
+Fields such as brand positioning, product description, and an audience’s primary needs hold only one current value.
+
+When you choose one of these fields, the dialog displays **This field can only replace its existing value.**
+
+If part of the current text still applies, combine it with the new details before saving.
+
+### Update aliases, keywords, and core capabilities
+
+Brand aliases, keywords, and core capabilities can each contain several values.
+
+To add a name, keyword, or feature, select **Add new item**.
+
+To edit a single value, open the brand or product profile and edit it there. **Choosing to replace a value during import without specifying the original item can overwrite the entire list.**
+
+## Resolve conflicts between new and existing information
+
+When two sources disagree, check where each statement came from, when it took effect, and which products or markets it covers.
+
+| Situation | Recommended action |
+| --- | --- |
+| The information is identical. | Clear the checkbox to avoid a duplicate. |
+| The source adds detail to an existing statement. | Add a supporting fact or expand the current entry. |
+| A new policy has replaced the old one. | Replace the existing entry. |
+| The statements apply to different products or versions. | Save each one under the corresponding product. |
+| The statements apply to different markets or regions. | Name the relevant market in each statement and save them separately. |
+| A new policy takes effect later. | Keep the current policy and update it on the effective date. |
+| You cannot verify which statement is correct. | Skip the item until you can confirm it. |
+
+### Multiple items target the same entry
+
+If two or more selected items would replace the same existing entry, Avidant displays this message.
+
+> Multiple candidates point to the same item. Merge their content or choose different destinations.
+
+![Two items target the same trial statement, triggering a message to merge them or change their destinations](/images/en/evidence/import-materials/import-conflict.png)
+
+You can resolve the conflict in several ways.
+
+- Combine the relevant details in one entry and clear the other checkboxes.
+- Save distinct facts in different sections.
+- Choose the correct product or audience for each item.
+- Use one item to replace the original and add the other information as separate entries.
+
+Continue once you’ve resolved the conflict.
+
+## Confirm changes
+
+After reviewing the entries, select **Continue to confirmation**.
+
+On **Confirm changes**, check the file name, number of selected items, destination brand, and the action and destination for each item.
+
+![Confirm changes lists one replacement and two additions, with Back to review and Save knowledge buttons](/images/en/evidence/import-materials/import-confirm.png)
+
+Select **Back to review** if anything needs to change.
+
+When you’re ready, select **Save knowledge**.
+
+Open the relevant tabs in the Brand Kit to check the new and updated entries.
+
+## Use imported information in your writing
+
+The agent can refer to the saved information in future articles.
+
+For example, after you update a trial policy, the agent can use the current duration and restrictions when writing product descriptions, trial guides, plan comparisons, and purchase FAQs.
+
+Review existing articles that rely on the old information.
+
+- **Drafts** — Ask the agent to recheck the relevant passages against the latest materials, then verify citations in the evidence panel.
+- **Finalized articles** — [Create a duplicate](/en/content/articles) if you need to make changes.
+- **Published articles** — Find the public page in publish history and update it on the original platform.
+
+Updating the Brand Kit does not automatically change finalized or published articles.
+
+For details, see [Evidence and citations](/en/content/evidence-and-writeback) and [Publish an article and view publish history](/en/content/publishing).
+
+## Frequently asked questions
+
+### Does uploading a file update the Brand Kit immediately?
+
+No. Avidant first extracts information and presents it for review. It adds the selected content to the Brand Kit when you select **Save knowledge**.
+
+### Can a single file cover multiple products?
+
+Yes. Clearly label each product, version, and description in the file. Check the owner of every item during review.
+
+### What if the product or audience I need is missing?
+
+Create the product, service, or audience in the Brand Kit and import the file again.
+
+If you’re ready to save other items, clear the checkboxes for items without a matching owner and save the rest first.
+
+### Why did Avidant skip part of my file?
+
+Avidant looks for information you can reuse across articles. The results may cover only part of the file.
+
+If an important detail is missing, reorganize the source file and import it again, or add the entry directly to the Brand Kit.
+
+### What if Avidant says the Brand Kit changed during review?
+
+Someone may have updated the Brand Kit in another tab or session while you were reviewing the import.
+
+Refresh the page, check the latest entries, and upload the file again. Review the new suggestions to avoid overwriting recent changes.
+
+### Can I import PDF or Word files directly?
+
+The Brand Kit accepts TXT, Markdown, HTML, CSV, and JSON. Convert PDF or Word content to a supported format before importing it.

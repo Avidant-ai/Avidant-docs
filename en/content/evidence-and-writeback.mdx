@@ -1,0 +1,173 @@
+---
+title: "Evidence and citations"
+og:description: "Follow citations to check claims and inferences, review new or outdated evidence, and choose what to add to your Brand Kit when you finalize an article."
+---
+
+When the AI agent writes an article, it gathers material for your brief and links facts, figures, and conclusions to supporting evidence.
+
+As you read the draft, you can trace key statements back to their sources. You can see which claims the sources support directly and which conclusions the agent drew from the available evidence.
+
+You can also decide whether to use external sources, ask the agent to find more evidence, or revise claims that lack support.
+
+## Where does the evidence come from?
+
+The sources available to the agent depend on your brief and template settings.
+
+| Source | What it includes |
+| --- | --- |
+| Brand Kit | Confirmed information about your brand, including positioning, product specifications, features, terms of service, and FAQs. |
+| AI Search Analysis | Original answers from AI platforms, brand mentions, recommendations, and cited sources. |
+| Data Sources | Search performance data from connected services such as Google Search Console. |
+| Existing reports and articles | Relevant sections of reports and articles finalized for the current brand. |
+| External search | Public information from the web, including industry research and product documentation. |
+
+When you create a custom template, you can specify which sources the agent may use and how it should handle missing information. See [Design the template](/en/content/templates#design-the-template).
+
+## Follow a citation in the article
+
+Go to **Content → Articles** and open the article you want to review.
+
+In Content Studio, numbered citations appear next to statements in the text. Select a citation number to open the **Evidence** panel on the right and highlight the corresponding entry.
+
+![The citation next to the trial and export terms highlights the Pro product guide in the Evidence panel](/images/en/content/evidence-and-writeback/locate.png)
+
+Each entry helps you check the following details.
+
+| Detail | What to look for |
+| --- | --- |
+| Title | The name of the source or the topic it covers. |
+| Type | Whether the entry is a citation, an inference, or an external search result. |
+| Content | An excerpt or summary relevant to the article. |
+| Source | Where the information came from, such as the Brand Kit, an AI answer, an earlier article, or an external website. |
+| Status | Whether the evidence has been adopted and whether it’s still valid. |
+
+If the source includes a link, open the original page to check the details in context.
+
+## Distinguish citations from inferences
+
+Avidant distinguishes facts taken directly from source material from the analysis and recommendations the agent draws from it.
+
+### Citation
+
+A **Citation** points to material that directly supports a statement.
+
+For example, a product guide in the Brand Kit might say the following.
+
+> The Pro plan includes a 14-day free trial. You can export design files during the trial. All trial exports include a watermark.
+
+The article can cite that guide for this statement.
+
+> Pro includes a 14-day free trial. You can export design files with a watermark during the trial.
+
+Check that the facts, conditions, and restrictions in the article match the source.
+
+### Inference
+
+An **Inference** is a conclusion, explanation, or recommendation the agent draws from one or more pieces of evidence.
+
+For example, the export restriction in the product guide could lead to this advice.
+
+> If your client needs a final design file without a watermark, the free trial may not meet your delivery requirements.
+
+The **Evidence** panel lists the sources behind an inference.
+
+![The product guide appears as a Citation, and the Inference about client delivery lists its supporting sources](/images/en/content/evidence-and-writeback/reason.png)
+
+Check both the accuracy of those sources and whether they justify the conclusion.
+
+## Review and manage evidence
+
+Select **Evidence** on the right side of Content Studio to review the sources associated with the article.
+
+| Section | What it contains |
+| --- | --- |
+| Pending evidence | Material that needs your review before you decide whether to use it. |
+| Confirmed evidence | Material already adopted for this article. |
+
+Avidant automatically confirms internal sources. These entries have no **Adopt** or **Discard** buttons. New material from external searches may require your review.
+
+![A help center search result under Pending evidence with Adopt and Discard buttons, followed by a confirmed product guide](/images/en/content/evidence-and-writeback/pending.png)
+
+### Adopt evidence
+
+If a source is reliable, accurate, and supports the claim, select **Adopt**. The entry moves to **Confirmed evidence**.
+
+When reviewing external material, check the following.
+
+- Does it come from a reputable organization, an official website, or the original research?
+- Is it current and relevant to the product version and market you’re writing about?
+- Does the article accurately convey what the source says?
+- If the article compares figures, do both sides use the same scope and calculation method?
+
+### Discard evidence
+
+If a source is outdated, irrelevant, or insufficient to support the claim, select **Discard** and confirm your choice in the dialog.
+
+Review the affected passage after you discard the evidence. Ask the agent to find a more reliable source or revise the unsupported statement.
+
+Discarding evidence from an article leaves the original Brand Kit entry intact.
+
+### Revoke adoption
+
+To review a source you previously adopted, select **Revoke adoption**. The entry returns to **Pending evidence**.
+
+![A help center result under Confirmed evidence with Revoke adoption and Discard buttons](/images/en/content/evidence-and-writeback/decision.png)
+
+## Add or replace evidence
+
+If a claim needs more support, use the chat on the left to ask the agent to find more material or rewrite the passage.
+
+You can also select a passage and choose [**Quote to chat**](/en/content/articles#quote-a-passage-in-chat) to ask about it directly.
+
+### Find the original data
+
+> Check the industry growth rate in this article. Cite the original study and include the reporting period and sample population. If you can’t find a reliable source, remove the percentage.
+
+### Replace an outdated source
+
+> Use the latest product guide in the Brand Kit to check the features, plans, and usage limits in the product description. Update the relevant citations.
+
+### Identify unsupported claims
+
+> Review the product benefits, performance figures, and competitor comparisons throughout the article. Point out any claims that lack clear evidence and suggest revisions.
+
+The agent follows your instructions using the sources available for the writing task.
+
+## What happens to evidence after you edit?
+
+When you edit the article directly or request a rewrite in chat, the original evidence may no longer support the revised text. The agent checks the affected facts and citations when it processes your changes.
+
+You may see these labels in the **Evidence** panel.
+
+| Label | Meaning | What to do |
+| --- | --- | --- |
+| New evidence | The agent found new material while writing or revising the article. | Review the source and decide whether to adopt it. |
+| Not cited in draft | You have confirmed the evidence, but the current text has no citation to it. | Check whether the relevant passage was deleted or rewritten. |
+| Invalid | The original material changed, was deleted, or is no longer valid. | Check the latest information and revise the text or replace the citation. |
+
+![The product guide is marked Invalid after a Brand Kit change, and a search result is marked Not cited in draft](/images/en/content/evidence-and-writeback/invalid.png)
+
+For example, a price change in the Brand Kit can invalidate evidence for an article that cites the old price. Ask the agent to check the article against the latest pricing.
+
+## Does adopting evidence update the Brand Kit?
+
+Adopting evidence affects only the current article.
+
+If you find product details, brand information, or FAQs worth keeping for future articles, choose what to add to your Brand Kit when you finalize the article.
+
+Select **Finalize** and check the selected information and its destination. Then select **Finalize & update Brand Kit**. Updating the Brand Kit uses credits.
+
+![The Finalize dialog shows the trial export restriction, the destination product and partition, and the Finalize & update Brand Kit button](/images/en/content/evidence-and-writeback/writeback.png)
+
+The agent can use the saved information in future articles. To leave the Brand Kit unchanged, clear all selections and select **Finalize only**.
+
+## Check evidence before finalizing
+
+Before you finalize the article, complete these steps.
+
+- Review all pending evidence.
+- Resolve invalid citations still in the text.
+- Accept or discard unconfirmed edits.
+- Resolve all pending revision comments.
+
+Read the key facts, figures, and inferences once more to make sure they accurately represent your brand and follow its writing guidelines.

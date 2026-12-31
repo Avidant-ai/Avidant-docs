@@ -1,0 +1,270 @@
+---
+title: "Data coverage and updates"
+og:description: "Check which platforms, questions, and dates AI Search Analysis covers, when new answers and citations appear, and how to compare performance across periods."
+---
+
+Avidant collects and analyzes answers from AI search platforms based on your brand’s target market, question matrix, and subscription.
+
+When you plan content or review a published article, check which questions and platforms the data covers and when Avidant collected the answers. This helps you identify the customer needs behind a change in brand performance and see where new or updated content appears.
+
+## Where does AI Search Analysis get its data?
+
+Avidant collects answers to the questions in your [question matrix](/en/evidence/question-matrix). It identifies the brands and products mentioned, the order of recommendations, the sources cited, and the sentiment expressed in the answers.
+
+The following settings determine what the analysis covers.
+
+| Setting | Effect on the analysis |
+| --- | --- |
+| Target market | Sets the country or region and determines which AI search platforms are available there |
+| Question matrix | Defines the customer needs, buying decisions, and use cases you monitor |
+| Brand and product information | Helps Avidant identify your brand and products in answers |
+| Competitor information | Helps Avidant identify competing brands and compare their performance |
+| AI search platforms | Determine where the answers come from |
+| Subscription plan | Determines access to ongoing monitoring, collection frequency, and question limits |
+
+Each brand has its own question matrix and collection history. If you manage multiple brands, switching brands updates **AI Search Analysis** to show data for the selected brand.
+
+## Which AI search platforms does Avidant support?
+
+Avidant currently supports seven AI search platforms.
+
+| AI search platform | Availability |
+| --- | --- |
+| ChatGPT | Included platform |
+| Google AI Overviews | Included platform |
+| Perplexity | Included platform |
+| Bing AI Mode | Included platform |
+| Gemini | Available as an add-on |
+| Claude | Available as an add-on |
+| Google AI Mode | Available as an add-on |
+
+The platforms available to a brand depend on your plan, active add-ons, and the brand’s target market.
+
+![The platform filter in AI Search Analysis showing the seven supported platforms](/images/en/evidence/ai-search-data/range-platforms.png)
+
+### Do all markets have the same platforms?
+
+Platform availability varies by country and region. Two brands on the same account may have different coverage if they target different markets.
+
+Review the results for each market separately to understand how local AI search platforms describe and recommend your brand, products, and competitors.
+
+### Does a platform add-on apply to every brand?
+
+Platform add-ons apply to your account. Each brand eligible for monitoring can use an active add-on if the platform supports that brand’s target market.
+
+To confirm which platforms a specific run covered, go to **Evidence → AI Search Analysis → Batch history**, select the run, and expand **Collection scope**.
+
+## How often does the data update?
+
+Avidant collects an initial set of answers after brand setup. Brands with ongoing monitoring also receive scheduled updates.
+
+### Initial collection
+
+After you finish setting up a brand, Avidant starts collecting answers based on the brand information, target market, and question matrix you confirmed during setup.
+
+Use the initial results to understand your starting position in AI search.
+
+- Which customer needs prompt AI to mention or recommend your brand?
+- How does AI explain your brand and your products’ main features?
+- Which competitors does it frequently recommend?
+- Which websites and articles does it cite?
+- How does it describe your strengths and limitations?
+
+These answers can help you decide what to write first and give you a baseline for assessing later changes.
+
+Collection and analysis take time. The full results appear in **AI Search Analysis** after the initial run finishes.
+
+![AI Search Analysis preparing the first set of results](/images/en/evidence/ai-search-data/range-initial.png)
+
+### Scheduled collection
+
+For brands with ongoing monitoring, Avidant automatically collects and analyzes new answers on the schedule set by your subscription.
+
+| Plan | Default monitoring frequency |
+| --- | --- |
+| Starter | No ongoing scheduled monitoring |
+| Standard | Daily |
+| Professional | Daily |
+| Ultra | Daily |
+
+Check your account’s subscription details for your current monitoring access.
+
+Scheduled runs generally process answers that the platforms generated earlier. Once the platforms return those answers, Avidant identifies brand mentions and analyzes citations and sentiment. This processing can delay when new results appear.
+
+Open [Batch history](/en/evidence/batch-history) to check the latest run’s status, completion time, and valid answer count.
+
+![Three consecutive runs and the latest run’s completion time and valid result count](/images/en/evidence/ai-search-data/range-runs.png)
+
+## Which questions does Avidant monitor?
+
+Avidant includes enabled questions in scheduled runs once they meet the monitoring requirements.
+
+| Question status | Included in scheduled runs? |
+| --- | --- |
+| Enabled and synced | Yes |
+| Disabled | No |
+| Deleted | No |
+| Quota locked | Paused until unlocked |
+| New or edited, awaiting sync | Eligible once the updated question syncs |
+
+If you disable or delete a question, previous runs retain its answers and analysis.
+
+![The question matrix showing enabled questions, the quota warning, and a Quota locked badge](/images/en/evidence/ai-search-data/range-lock.png)
+
+### When do changes to the question matrix take effect?
+
+Avidant syncs the updated questions after you save the matrix. New or edited questions start receiving answers in subsequent scheduled runs. Questions added or replaced today generally become eligible after today’s collection cycle.
+
+Saving the matrix does not generate an immediate answer. After a later run finishes, open **Batch history** to confirm that the new question received a valid answer.
+
+### Why do some enabled questions have no data?
+
+- You just added or edited the question, and the next eligible run has yet to start.
+- The updated question is still syncing.
+- The question exceeds your plan’s quota.
+- Some platforms have yet to return a valid answer.
+- Analysis is in progress, or part of the run failed.
+
+Check the question in **Question matrix**, then review the run in **Batch history**.
+
+## What do the analysis filters cover?
+
+In **Evidence → AI Search Analysis**, choose the time range, platform, and question type relevant to your analysis.
+
+### Time range
+
+| Time range | Useful for reviewing |
+| --- | --- |
+| Last 7 days | Recent brand performance, early citations of new articles, and short-term changes |
+| Last 15 days | Changes following a content update and recent competitor performance |
+| Last 30 days | Monthly content performance, brand visibility, and recommendation trends |
+| Last 90 days | Longer-term brand performance, content strategy, and shifts in competition |
+
+Changing the time range changes the results displayed. Your collection schedule stays the same.
+
+If you just set up a brand, selecting the last 90 days shows only the data Avidant has collected so far.
+
+### AI platform
+
+Select **All platforms** for combined results across the selected time range. Choose one platform to examine its mentions, rankings, citations, and sentiment.
+
+![Sources filtered to ChatGPT over the last 30 days](/images/en/evidence/ai-search-data/range-time.png)
+
+Platforms can use different retrieval methods, sources, and recommendation criteria. When planning content for a particular platform, read its answers and the material it cites.
+
+### Question type
+
+The three views cover different questions.
+
+| View | Coverage |
+| --- | --- |
+| Brand insights | Recommendation questions |
+| Sources | All question types, or just Recommendation, Comparison, or Evaluation |
+| Sentiment | Assessments from answers to all question types |
+
+![The question type menu in Sources with All types, Recommendation, Comparison, and Evaluation](/images/en/evidence/ai-search-data/range-types.png)
+
+Conversation counts can therefore vary across views even when the time range and platform match.
+
+For metric definitions and calculations, see [Brand insights, sources, and sentiment](/en/evidence/insights-sources-sentiment).
+
+## When do citations update after publication?
+
+Once you [save an article’s published URL](/en/content/publishing), the article appears in **Sources → Content placement monitoring**.
+
+Avidant checks the registered article against citations it has already collected and continues to update the results as new answers arrive.
+
+### Check an article’s status
+
+| Status | Meaning |
+| --- | --- |
+| Pending | Avidant has registered the link and needs valid monitoring data to confirm its status |
+| Cited | Avidant found a citation to the article in a collected answer |
+| Not cited | Avidant has received valid monitoring data since registration and has yet to find a citation |
+
+![Pending, Not cited, and Cited articles with citation dates in Content placement monitoring](/images/en/evidence/ai-search-data/range-links.png)
+
+If an article has no citations yet, review the following questions.
+
+- Is the saved link the article’s final public URL?
+- Does your question matrix cover the main questions the article answers?
+- Has Avidant collected answers to those questions since publication?
+- Which sources do the platforms currently cite for those questions?
+- Does the article offer explanations, data, or supporting evidence directly relevant to the reader’s needs?
+
+Each AI search platform decides when to retrieve, use, and cite a page. The time to a first citation varies, and Avidant cannot guarantee that any particular article will receive one.
+
+### What happens if I update an existing article?
+
+If you keep the same public URL, Avidant continues tracking citations to that address.
+
+Because both versions share a URL, the citation count alone cannot tell you whether AI used the revised content. Check the date you updated the article, then read answers from later runs. Look for the revised specifications, prices, feature descriptions, or other details you changed.
+
+## How can I compare brand performance over time?
+
+Keep monitoring coverage as consistent as possible when comparing periods. The following changes can affect your metrics.
+
+| Change | Possible effect |
+| --- | --- |
+| Adding many questions | Changes the set of answers used for mention and recommendation rates |
+| Disabling questions | Changes how much weight each use case carries in the overall results |
+| Adding a platform | Brings that platform’s answers into the combined metrics |
+| Changing competitors | Changes the comparison group and some sentiment results |
+| Editing a brand name or alias | Can affect recognition of the brand in later answers |
+| Collection failures on some platforms | Reduces the number of valid answers available for analysis |
+
+### Read mention counts and rates together
+
+Consider these results from two periods.
+
+| Metric | Previous period | Current period |
+| --- | ---: | ---: |
+| Recommendation conversations | 100 | 150 |
+| Brand mentions | 40 | 54 |
+| Brand mention rate | 40% | 36% |
+
+Your brand appeared in 14 more answers. The total number of recommendation answers grew faster, so the mention rate fell by four percentage points.
+
+If you added questions during this period, review the original questions and the new ones separately. This helps identify where your content now covers customer needs more effectively and which use cases still need attention.
+
+### Keep a core set of questions
+
+Retain questions that consistently reflect your business, your customers’ needs, and your competitive advantages. Consider covering the following areas.
+
+- Core products and solutions
+- Key audiences and use cases
+- Factors that shape purchase decisions
+- Differences between your brand and its main competitors
+- Recurring questions about features, prices, and limitations
+
+Add questions for each new content initiative while keeping the core questions in place. This gives you a consistent basis for tracking changes over time.
+
+## Frequently asked questions
+
+### Do conversation counts measure actual search volume?
+
+No. They count valid answers Avidant collected for your question matrix. They cannot tell you how often users ask those questions on an AI search platform.
+
+To analyze your website’s impressions, clicks, and search queries on Google Search, [connect Google Search Console](/en/evidence/data-sources).
+
+### Does brand mention rate measure market share?
+
+No. It measures visibility for the selected questions, platforms, and dates. One answer can mention multiple brands, so their mention rates can add up to more than 100%.
+
+### Why is there no new data today?
+
+Check that your plan includes ongoing monitoring, that you have enabled and synced questions, and that the latest run has finished. If **Batch history** shows **Running** or **Analyzing**, wait for the run to finish.
+
+### Will a new platform add-on fill in historical data?
+
+Once the add-on takes effect and the configuration syncs, the platform participates in subsequent runs. Completed runs retain their original coverage and results. Start your analysis from the date the new platform first returned a valid answer.
+
+### Why do citation counts differ between Content placement monitoring and the selected time range?
+
+**Content placement monitoring** tracks cumulative citations to the URLs registered for the current brand. The metrics and rankings in **Sources** follow the selected time range, platform, and question type. These counts can differ because they cover different sets of answers.
+
+### Can I write articles before monitoring data is available?
+
+Yes. You can [start an article](/en/content/start-a-task) using your Brand Kit, existing product materials, audience needs, and writing instructions.
+
+Once AI search results are available, use your brand’s performance, the reasons AI recommends competitors, and the sources it cites to refine your content strategy and choose future topics.

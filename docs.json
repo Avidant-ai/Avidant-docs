@@ -34,7 +34,7 @@
       "x": "https://x.com/avidant_ai"
     }
   },
-  "description": "了解如何使用 Avidant 规划选题、撰写品牌内容、审核证据和管理发布记录。",
+  "description": "用 Avidant 创作、审核和发布品牌内容，管理品牌资料，并借助 AI 搜索分析规划选题。",
   "navigation": {
     "languages": [
       {
@@ -42,74 +42,274 @@
         "groups": [
           {
             "group": "快速开始",
-            "icon": "bullseye-arrow",
             "pages": [
               "zh/getting-started/overview",
               "zh/getting-started/account-and-init",
-              "zh/getting-started/languages"
+              "zh/tutorials/todo-to-published-article"
             ]
           },
           {
-            "group": "内容创作与发布",
-            "icon": "edit",
+            "group": "功能指南",
             "pages": [
-              "zh/content/start-a-task",
-              "zh/content/templates",
-              "zh/evidence/brand-kit-and-rules",
-              "zh/evidence/import-materials",
-              "zh/content/articles",
-              "zh/content/evidence-and-writeback",
-              "zh/content/multilingual-versions",
-              "zh/content/publishing"
+              {
+                "group": "文章创作与发布",
+                "expanded": true,
+                "pages": [
+                  "zh/content/start-a-task",
+                  "zh/content/templates",
+                  "zh/content/articles",
+                  "zh/content/evidence-and-writeback",
+                  "zh/content/multilingual-versions",
+                  "zh/content/publishing"
+                ]
+              },
+              {
+                "group": "品牌知识库",
+                "pages": [
+                  "zh/evidence/brand-kit-and-rules",
+                  "zh/evidence/import-materials"
+                ]
+              },
+              {
+                "group": "AI 搜索分析",
+                "pages": [
+                  "zh/evidence/question-matrix",
+                  "zh/evidence/insights-sources-sentiment",
+                  "zh/evidence/batch-history",
+                  "zh/evidence/ai-search-data"
+                ]
+              },
+              {
+                "group": "报告与内容策略",
+                "pages": [
+                  "zh/content/reports",
+                  "zh/strategy/findings",
+                  "zh/strategy/actions",
+                  "zh/strategy/todos"
+                ]
+              }
             ]
           },
           {
-            "group": "实战教程",
-            "icon": "book-open-lines",
+            "group": "设置与帮助",
             "pages": [
-              "zh/tutorials/todo-to-published-article",
+              {
+                "group": "设置与计费",
+                "pages": [
+                  "zh/getting-started/languages",
+                  "zh/evidence/data-sources",
+                  "zh/support/plans-and-credits"
+                ]
+              },
+              {
+                "group": "帮助与参考",
+                "pages": [
+                  "zh/support/faq",
+                  "zh/support/glossary",
+                  "zh/support/privacy-and-security"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "延伸阅读",
+            "hidden": true,
+            "pages": [
               "zh/tutorials/first-brand-and-report",
-              "zh/tutorials/findings-to-plan"
-            ]
-          },
-          {
-            "group": "选题与 AI 搜索分析",
-            "icon": "shield-check",
-            "pages": [
-              "zh/evidence/ai-search-data",
-              "zh/evidence/question-matrix",
-              "zh/evidence/insights-sources-sentiment",
-              "zh/evidence/batch-history",
-              "zh/evidence/data-sources"
-            ]
-          },
-          {
-            "group": "报告与内容规划",
-            "icon": "route",
-            "pages": [
-              "zh/content/reports",
+              "zh/tutorials/findings-to-plan",
               "zh/strategy/concepts-and-flow",
-              "zh/strategy/findings",
-              "zh/strategy/actions",
-              "zh/strategy/todos"
+              "zh/support/troubleshooting"
+            ]
+          }
+        ],
+        "default": true
+      },
+      {
+        "language": "zh-Hant",
+        "navbar": {
+          "primary": {
+            "type": "button",
+            "label": "開啟 Avidant",
+            "href": "https://www.avidant.ai/"
+          },
+          "links": [
+            {
+              "label": "官網",
+              "href": "https://www.avidant.ai/"
+            },
+            {
+              "label": "聯絡我們",
+              "href": "mailto:contact@avidant.ai"
+            }
+          ]
+        },
+        "groups": [
+          {
+            "group": "快速開始",
+            "pages": [
+              "zh-Hant/getting-started/overview",
+              "zh-Hant/getting-started/account-and-init",
+              "zh-Hant/tutorials/todo-to-published-article"
             ]
           },
           {
-            "group": "支持",
-            "icon": "question-circle",
+            "group": "功能指南",
             "pages": [
-              "zh/support/faq",
-              "zh/support/troubleshooting",
-              "zh/support/glossary",
-              "zh/support/plans-and-credits",
-              "zh/support/privacy-and-security"
+              {
+                "group": "文章創作與發布",
+                "expanded": true,
+                "pages": [
+                  "zh-Hant/content/start-a-task",
+                  "zh-Hant/content/templates",
+                  "zh-Hant/content/articles",
+                  "zh-Hant/content/evidence-and-writeback",
+                  "zh-Hant/content/multilingual-versions",
+                  "zh-Hant/content/publishing"
+                ]
+              },
+              {
+                "group": "品牌知識庫",
+                "pages": [
+                  "zh-Hant/evidence/brand-kit-and-rules",
+                  "zh-Hant/evidence/import-materials"
+                ]
+              },
+              {
+                "group": "AI 搜索分析",
+                "pages": [
+                  "zh-Hant/evidence/question-matrix",
+                  "zh-Hant/evidence/insights-sources-sentiment",
+                  "zh-Hant/evidence/batch-history",
+                  "zh-Hant/evidence/ai-search-data"
+                ]
+              },
+              {
+                "group": "報告與內容策略",
+                "pages": [
+                  "zh-Hant/content/reports",
+                  "zh-Hant/strategy/findings",
+                  "zh-Hant/strategy/actions",
+                  "zh-Hant/strategy/todos"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "設定與說明",
+            "pages": [
+              {
+                "group": "設定與計費",
+                "pages": [
+                  "zh-Hant/getting-started/languages",
+                  "zh-Hant/evidence/data-sources",
+                  "zh-Hant/support/plans-and-credits"
+                ]
+              },
+              {
+                "group": "說明與參考",
+                "pages": [
+                  "zh-Hant/support/faq",
+                  "zh-Hant/support/glossary",
+                  "zh-Hant/support/privacy-and-security"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "language": "en",
+        "navbar": {
+          "primary": {
+            "type": "button",
+            "label": "Open Avidant",
+            "href": "https://www.avidant.ai/"
+          },
+          "links": [
+            {
+              "label": "Website",
+              "href": "https://www.avidant.ai/"
+            },
+            {
+              "label": "Contact us",
+              "href": "mailto:contact@avidant.ai"
+            }
+          ]
+        },
+        "groups": [
+          {
+            "group": "Quickstart",
+            "pages": [
+              "en/getting-started/overview",
+              "en/getting-started/account-and-init",
+              "en/tutorials/todo-to-published-article"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              {
+                "group": "Writing and publishing",
+                "expanded": true,
+                "pages": [
+                  "en/content/start-a-task",
+                  "en/content/templates",
+                  "en/content/articles",
+                  "en/content/evidence-and-writeback",
+                  "en/content/multilingual-versions",
+                  "en/content/publishing"
+                ]
+              },
+              {
+                "group": "Brand Kit",
+                "pages": [
+                  "en/evidence/brand-kit-and-rules",
+                  "en/evidence/import-materials"
+                ]
+              },
+              {
+                "group": "AI Search Analysis",
+                "pages": [
+                  "en/evidence/question-matrix",
+                  "en/evidence/insights-sources-sentiment",
+                  "en/evidence/batch-history",
+                  "en/evidence/ai-search-data"
+                ]
+              },
+              {
+                "group": "Reports and content strategy",
+                "pages": [
+                  "en/content/reports",
+                  "en/strategy/findings",
+                  "en/strategy/actions",
+                  "en/strategy/todos"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Settings and help",
+            "pages": [
+              {
+                "group": "Settings and billing",
+                "pages": [
+                  "en/getting-started/languages",
+                  "en/evidence/data-sources",
+                  "en/support/plans-and-credits"
+                ]
+              },
+              {
+                "group": "Help and reference",
+                "pages": [
+                  "en/support/faq",
+                  "en/support/glossary",
+                  "en/support/privacy-and-security"
+                ]
+              }
             ]
           }
         ]
       }
     ]
-  },
-  "search": {
-    "prompt": "搜索文档"
   }
 }

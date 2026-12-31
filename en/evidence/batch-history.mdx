@@ -1,0 +1,268 @@
+---
+title: "Batch history and original answers"
+og:description: "Review the questions, metrics, original answers, and citations from each run. Compare how AI describes and recommends your product before and after publication."
+---
+
+When planning content, you may want to know why AI recommends a competitor first or overlooks a key advantage of your product. After publishing an article, you can check whether AI cites it and how its description of your brand has changed.
+
+**Batch history** lets you read how different AI search platforms answered the same question over time. Review brand mentions, product recommendations, sentiment, and citations as they appeared in each run.
+
+Avidant saves the questions, brand and product details, metrics, and original answers for each run. You can revisit those results even after you change your question matrix or update your brand information.
+
+## Open batch history
+
+Go to **Evidence → AI Search Analysis** and select **Batch history** in the upper right.
+
+![Batch history in the upper right of AI Search Analysis](/images/en/evidence/batch-history/history-entry.png)
+
+The page has three main areas.
+
+| Area | What you can review |
+| --- | --- |
+| Runs | The date, status, answer count, and platforms for each run |
+| Collection snapshot | Brand performance, sources, sentiment metrics, and the scope of the selected run |
+| Monitor results | Individual questions, AI answers, sentiment, and citations |
+
+Select a run on the left to see its results. Select **Load more** to find earlier runs.
+
+![List of runs on the left and the selected collection snapshot on the right](/images/en/evidence/batch-history/history-overview.png)
+
+## What is a run?
+
+Avidant periodically collects answers from AI search platforms using your brand’s [question matrix](/en/evidence/question-matrix). A run groups the questions, answers, citations, and analysis from one collection cycle.
+
+Different platforms may give different answers to the same question. A platform’s answer can also change over time. Compare runs to see how those answers describe your brand and products.
+
+### Run status
+
+| Status | Meaning |
+| --- | --- |
+| Queued | The run is waiting to start |
+| Running | Avidant is collecting answers from AI search platforms |
+| Analyzing | Avidant is identifying brands, products, recommendation positions, sentiment, and citations |
+| Completed | Collection and analysis have finished |
+| Partially failed | Some collection or analysis tasks failed. You can still review the results that succeeded |
+| Failed | Avidant could not complete collection or analysis |
+
+You can follow collection and analysis progress on this page. Metrics and individual answers appear once analysis finishes.
+
+![Analyzing status with the number of answers processed so far and the total](/images/en/evidence/batch-history/history-progress.png)
+
+## Review the collection snapshot
+
+The snapshot shows how your brand appeared in AI search during one run. It includes the run ID, status, start and completion times, valid answer count, and three groups of metrics.
+
+### Brand insights
+
+| Metric | Definition |
+| --- | --- |
+| Recommendation conversations | Valid answers to recommendation questions in the run |
+| Brand mentions | Recommendation answers that mention your brand or product |
+| Brand mention rate | Share of recommendation answers that mention your brand |
+| Top-of-mind rate | Share of answers mentioning your brand that rank it first |
+| Top-3 recommendation rate | Share of answers mentioning your brand that rank it in the top three |
+
+### Sources
+
+| Metric | Definition |
+| --- | --- |
+| Total conversations | All valid answers in the run |
+| Referenced sources | Number of distinct sources cited |
+| Referenced articles | Number of distinct articles cited |
+| Top article references | Number of answers that cite the most frequently cited article |
+
+### Sentiment
+
+| Metric | Definition |
+| --- | --- |
+| Mentioned / total conversations | Answers with a sentiment classification for your brand, alongside the total number of valid answers |
+| Positive share | Percentage of classified assessments that are positive |
+| Negative share | Percentage of classified assessments that are negative |
+| Sentiment score | Overall score out of 10 based on those assessments |
+
+See [Brand insights, sources, and sentiment](/en/evidence/insights-sources-sentiment) for calculations and guidance on interpreting each metric.
+
+## Check what the run covered
+
+Expand **Collection scope** at the bottom of the snapshot to review the brand information and questions used for that run.
+
+| Field | What it shows |
+| --- | --- |
+| Platforms | AI search platforms covered by the run |
+| Brand entities | The brand name and aliases used to identify it |
+| Product entities | Products included in the analysis |
+| Competitor entities | Competing brands included in the analysis |
+| Frozen questions | The original wording and type of each question in the run |
+
+![Collection scope showing platforms, brand, products, competitors, and frozen questions](/images/en/evidence/batch-history/history-scope.png)
+
+### What are frozen questions?
+
+Avidant saves a copy of the questions used for each run under **Frozen questions**. If you later edit, disable, or delete a question, completed runs retain the wording used at the time.
+
+Before comparing brand performance across dates, check whether both runs used the same wording. Even when questions express similar needs, a change in the buyer’s role, budget, use case, or product requirements can influence the recommendations.
+
+## Find the answers behind a metric
+
+Select a metric in the snapshot to filter **Monitor results** below it.
+
+| Select this metric | Answers shown |
+| --- | --- |
+| Brand mentions | Recommendation answers that mention your brand |
+| Brand mention rate | Recommendation answers that mention your brand |
+| Top-of-mind rate | Answers that rank your brand first |
+| Top-3 recommendation rate | Answers that rank your brand in the top three |
+| Positive share | Answers that include a positive assessment of your brand |
+| Negative share | Answers that include a negative assessment of your brand |
+
+![Top-of-mind rate selected with two matching answers under Monitor results](/images/en/evidence/batch-history/history-filter.png)
+
+Read the matching answers to understand what influenced the results.
+
+- Which customer needs lead AI to recommend your product first?
+- Which advantages does AI emphasize when recommending your brand?
+- Which features, services, or terms receive positive feedback?
+- What concerns or drawbacks does AI raise?
+- Which sources support these recommendations and assessments?
+
+To see all answers again, select the active metric a second time or select **×** on the filter above the results.
+
+## Read an original AI answer
+
+Each entry under **Monitor results** includes the question, an answer excerpt, the AI platform, sentiment, citation count, and collection time.
+
+![Questions, excerpts, sentiment labels, and View full result in Monitor results](/images/en/evidence/batch-history/history-results.png)
+
+Select **View full result** to open the answer and its supporting details.
+
+### Full AI answer
+
+Read the platform’s complete response to the original question. Consider the following as you review it.
+
+- How did AI interpret the question and the customer’s needs?
+- Which brands and products did it recommend?
+- In what order did it recommend them?
+- Which criteria did it use to compare products?
+- How did it describe features, advantages, and limitations?
+- Did it give different advice to different audiences?
+
+Use these details to decide which features and buying criteria deserve more attention in your content.
+
+![The question, full AI answer, and recognized details](/images/en/evidence/batch-history/history-answer.png)
+
+### Recognized details
+
+Avidant identifies brands, products, recommendations, and sentiment in the original answer so you can review the main points quickly.
+
+| Field | What it shows |
+| --- | --- |
+| Mentioned brands | Brand names identified in the answer |
+| Mentioned products | Specific products identified in the answer |
+| Recommended brands | Brands identified in the first three recommendation positions |
+| Sentiment | Positive, Neutral, Negative, or Unclear for the answer as a whole |
+
+An answer can discuss several brands and assess each one differently. Read the surrounding text to confirm which brand a particular comment refers to.
+
+### Citations
+
+When the platform provides external references, **Citations** can show the following details.
+
+- Article title
+- Source URL
+- Quoted passage, when available
+
+Select a linked title to open the original page.
+
+![Article titles, source URLs, and quoted passages under Citations](/images/en/evidence/batch-history/history-citations.png)
+
+Review the sources AI used to describe products, compare brands, or give buying advice. Check whether the information is accurate, complete, and up to date.
+
+## Use original answers to improve your content
+
+### Analyze the reasons for a recommendation
+
+When AI recommends your brand, compare the features it highlights with the value you want readers to understand.
+
+| What the answer emphasizes | Content to consider |
+| --- | --- |
+| A feature frequently drives recommendations | Explain how to use it, where it helps, and what results customers can expect |
+| Price is the main selling point | Describe product capabilities, support, and the long-term benefits of using it |
+| Recommendations focus on a particular industry or audience | Develop industry-specific solution pages and customer stories |
+| AI rarely mentions a key differentiator | Publish product comparisons, test results, and evidence for your claims |
+
+### Understand why AI recommends competitors
+
+When AI omits your brand or ranks another product higher, examine its reasons for choosing the alternatives.
+
+- Which criteria did AI use?
+- How do competing products meet those criteria?
+- Does your product have the same capabilities?
+- How clearly does your existing content explain them?
+- Do you have product documentation, customer examples, or test data to support your claims?
+
+Use your product’s actual capabilities to decide which opportunities to include in your content strategy.
+
+### Find information to correct or update
+
+Compare the original answers with their sources to find inaccurate or outdated product information.
+
+| What you find | Suggested action |
+| --- | --- |
+| AI describes a discontinued feature | Update product pages and help articles that still mention it |
+| AI cites old prices | Clarify current plans, prices, and effective dates |
+| AI confuses products or editions | Explain how the products differ and compare features across versions |
+| AI misinterprets a restriction | Specify when it applies and add instructions or FAQs |
+| AI cites an inaccurate third-party page | Verify the facts and improve your official explanation with evidence others can cite |
+
+If the same outdated information appears in your [Brand Kit](/en/evidence/brand-kit-and-rules), update it so future drafts use the correct details.
+
+## Compare answers before and after publication
+
+Use batch history to check whether answers to your target questions have changed since you published an article.
+
+1. Confirm the publication time and public URL in [publish history](/en/content/publishing).
+2. Open **Batch history** and choose a run that finished before publication.
+3. Find the target question and read the full answer and citations for the platform you want to track.
+4. Choose a run after publication.
+5. Find the same question on the same platform and compare the two answers.
+
+| Area | What to check |
+| --- | --- |
+| Brand mentions | Does AI now introduce your brand in the target situation? |
+| Ranking | Does it recommend your product? Has its position changed? |
+| Reasons | Does it mention the advantages your article explains? |
+| Citations | Does the new article appear among the sources? |
+| Accuracy | Has AI corrected or filled in outdated, incorrect, or missing details? |
+| Sentiment | Have negative comments or concerns changed? |
+
+Models, available sources, and the wording of generated answers can all change. Review several runs alongside brand performance trends and article citations to assess the impact of your content.
+
+## Frequently asked questions
+
+### Will editing the question matrix change earlier answers?
+
+No. Completed runs retain their original questions, answers, and analysis. The updated matrix applies to later runs.
+
+### Why does the same question get different answers over time?
+
+AI platforms may retrieve different information or change their models and recommendation criteria. Even an identical question can produce different wording, rankings, and citations.
+
+### Why do some answers under Negative share have a Neutral or Positive label?
+
+The filter finds answers with a negative assessment of your brand. The label in **Monitor results** describes the entire answer.
+
+These can differ when AI evaluates multiple brands in one answer. Open the full result to see exactly what it said about yours.
+
+### Why are citations missing from some answers?
+
+The platform may have returned an answer without external citations or without reference details that Avidant can display. You can still review the full answer and recognized details.
+
+### Why can’t I find an answer from a particular platform?
+
+Check that the platform was in the collection scope. Review the run status and valid answer count, then clear any active metric filter. If collection or analysis partially failed, the platform may have no valid answer for that question.
+
+### How does batch history differ from AI Search Analysis?
+
+**AI Search Analysis** shows performance, trends, source distribution, and sentiment over a period of time. **Batch history** preserves the questions, brand information, metrics, original answers, and citations from a particular run.
+
+When a trend catches your attention, use batch history to find and read the answers behind the change.
